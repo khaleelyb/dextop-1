@@ -17,7 +17,11 @@ class LinuxProotRunTest {
         File(System.getenv("SystemRoot"), "System32/WindowsPowerShell/v1.0/powershell.exe").path,
         "-NoProfile", "-NonInteractive", "-Command", windowsScript
     ) else ProcessBuilder("/bin/sh", "-c", unixScript)
-    private fun sleeper() = command("Start-Sleep -Seconds 30", "sleep 30")
+    private fun sleeper() = if (windows) {
+        command("Start-Sleep -Seconds 30", "sleep 30")
+    } else {
+        ProcessBuilder("/bin/sleep", "30")
+    }
 
     @Test(timeout = 15000) fun drainsOutputWhileSupplyingInput() {
         val observed = AtomicReference<String>()
