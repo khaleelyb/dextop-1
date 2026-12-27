@@ -1260,6 +1260,14 @@ class AppLocalizationsRu extends AppLocalizations {
   String get samsungRestoreSuccess => 'Настройки Samsung восстановлены';
 
   @override
+  String get samsungRestoreDisplaySettings =>
+      'Восстановить сохранённые настройки дисплея';
+
+  @override
+  String get samsungRestoreDisplaySettingsDescription =>
+      'Восстанавливает разрешение внешнего дисплея Samsung, масштаб, размер шрифта, поворот и расположение, сохранённые до включения этих настроек. Виртуальные дисплеи других приложений не удаляются.';
+
+  @override
   String get samsungConfirmTitle => 'Подтверждение изменения настроек';
 
   @override

@@ -102,6 +102,39 @@ class SamsungDesktopSettings(private val context: Context) {
         return read()
     }
 
+    fun restoreDisplaySettings(): Map<String, Any> {
+        check(isSamsungDevice()) {
+            moe.n4tsu.dextop.localText("uiSamsungDesktopSettingsAreOnlyAvailableOnSamsungDevices")
+        }
+        val preferences = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+        val serialized = preferences.getString(KEY_BACKUP, null)
+            ?: error(moe.n4tsu.dextop.localText("uiNoSamsungDesktopSettingsBackupIsAvailable"))
+        val backup = JSONObject(serialized)
+        check(privilegedAccess.isAvailable()) { NativeStrings.text("nativeShizukuUnavailable") }
+        val missingSettings = DISPLAY_SETTING_IDS.filterNot(backup::has)
+        check(missingSettings.isEmpty()) {
+            "Saved Samsung display settings are missing: ${missingSettings.joinToString()}"
+        }
+        DISPLAY_SETTING_IDS.forEach { id ->
+            val entry = entries.getValue(id)
+            val namespace = entry.namespace.name.lowercase()
+            val key = platformKeys.getValue(id)
+            val command = if (backup.isNull(id)) {
+                privilegedAccess.execute("settings", "delete", namespace, key)
+            } else {
+                privilegedAccess.execute("settings", "put", namespace, key, backup.getString(id))
+            }
+            check(command.succeeded) {
+                moe.n4tsu.dextop.InlineStrings.format(
+                    moe.n4tsu.dextop.localText("uiUnableToRestoreSamsungDesktopSetting0"),
+                    key
+                )
+            }
+        }
+        OperationLog.i(context, "SamsungDesktopSettings", "saved display settings restored")
+        return read()
+    }
+
     fun write(id: String, value: Any?) {
         check(isSamsungDevice()) {
             moe.n4tsu.dextop.localText("uiSamsungDesktopSettingsAreOnlyAvailableOnSamsungDevices")
@@ -174,5 +207,12 @@ class SamsungDesktopSettings(private val context: Context) {
     companion object {
         private const val PREFS = "samsung_desktop_settings_backup"
         private const val KEY_BACKUP = "original_values_v1"
+        private val DISPLAY_SETTING_IDS = listOf(
+            "resolution",
+            "screenZoom",
+            "fontScale",
+            "displayOrientation",
+            "displayArrangement"
+        )
     }
 }

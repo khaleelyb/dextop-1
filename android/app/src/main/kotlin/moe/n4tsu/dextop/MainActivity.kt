@@ -637,6 +637,12 @@ open class MainActivity : FlutterActivity() {
                 }.onSuccess(result::success).onFailure {
                     result.error("SAMSUNG_SETTINGS_RESTORE", it.message, null)
                 }
+                "restoreSamsungDisplaySettings" -> runCatching {
+                    SamsungDesktopSettings(this).restoreDisplaySettings()
+                }.onSuccess(result::success).onFailure {
+                    Log.e(logTag, "Samsung display settings restore failed", it)
+                    result.error("SAMSUNG_DISPLAY_SETTINGS_RESTORE", it.message, null)
+                }
                 "lastSessionLog" -> result.success(OperationLog.readLastSession(this))
                 "deviceReportIdentity" -> result.success(mapOf(
                     "manufacturer" to Build.MANUFACTURER,

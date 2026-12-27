@@ -390,6 +390,8 @@
   "samsungSettingsTitle": "Samsungデスクトップ設定",
   "samsungSettingsSummary": "表示・入力・タスクバー設定",
   "samsungRestoreSuccess": "Samsung設定を元の環境へ復元しました",
+  "samsungRestoreDisplaySettings": "保存したディスプレイ設定を復元",
+  "samsungRestoreDisplaySettingsDescription": "この設定を有効にする前に保存したSamsungの外部解像度、ズーム、フォントサイズ、回転、配置に戻します。他のアプリが作成した仮想ディスプレイは削除されません。",
   "samsungConfirmTitle": "設定変更の確認",
   "samsungPermanentWarning": "この項目はDextopの体験と通常使用時のデスクトップ環境に恒久的（初期化されるまで）な影響を及ぼす可能性があります。",
   "samsungAcceptEnable": "同意して有効化",

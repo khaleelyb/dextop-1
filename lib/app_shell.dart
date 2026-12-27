@@ -279,6 +279,11 @@ class NativeBridge {
         'restoreSamsungDesktopSettings',
       ) ??
       {};
+  Future<Map<String, dynamic>> restoreSamsungDisplaySettings() async =>
+      await channel.invokeMapMethod<String, dynamic>(
+        'restoreSamsungDisplaySettings',
+      ) ??
+      {};
   Future<Map<String, dynamic>> displayTopology() async =>
       await channel.invokeMapMethod<String, dynamic>('displayTopology') ?? {};
   Future<Map<String, dynamic>> displayModeDisplays() async =>

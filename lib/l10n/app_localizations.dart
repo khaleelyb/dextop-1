@@ -2447,6 +2447,18 @@ abstract class AppLocalizations {
   /// **'Samsung設定を元の環境へ復元しました'**
   String get samsungRestoreSuccess;
 
+  /// No description provided for @samsungRestoreDisplaySettings.
+  ///
+  /// In ja, this message translates to:
+  /// **'保存したディスプレイ設定を復元'**
+  String get samsungRestoreDisplaySettings;
+
+  /// No description provided for @samsungRestoreDisplaySettingsDescription.
+  ///
+  /// In ja, this message translates to:
+  /// **'この設定を有効にする前に保存した外部解像度、画面ズーム、フォントサイズ、回転、配置に戻します。'**
+  String get samsungRestoreDisplaySettingsDescription;
+
   /// No description provided for @samsungConfirmTitle.
   ///
   /// In ja, this message translates to:

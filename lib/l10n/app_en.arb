@@ -390,6 +390,8 @@
   "samsungSettingsTitle": "Samsung desktop settings",
   "samsungSettingsSummary": "Display, input and taskbar settings",
   "samsungRestoreSuccess": "Samsung settings restored",
+  "samsungRestoreDisplaySettings": "Restore saved display settings",
+  "samsungRestoreDisplaySettingsDescription": "Restores the Samsung external resolution, zoom, font size, rotation, and arrangement saved before these settings were enabled. It does not remove virtual displays created by other apps.",
   "samsungConfirmTitle": "Confirm settings access",
   "samsungPermanentWarning": "These settings may permanently affect Dextop and the desktop environment used normally until they are reset.",
   "samsungAcceptEnable": "Accept and enable",

@@ -1189,6 +1189,13 @@ class AppLocalizationsZh extends AppLocalizations {
   String get samsungRestoreSuccess => '已恢复 Samsung 设置';
 
   @override
+  String get samsungRestoreDisplaySettings => '恢复已保存的显示设置';
+
+  @override
+  String get samsungRestoreDisplaySettingsDescription =>
+      '恢复启用这些设置前保存的 Samsung 外接显示分辨率、缩放、字体大小、旋转方向和排列方式。不会移除其他应用创建的虚拟显示屏。';
+
+  @override
   String get samsungConfirmTitle => '确认更改设置';
 
   @override

@@ -1202,6 +1202,13 @@ class AppLocalizationsJa extends AppLocalizations {
   String get samsungRestoreSuccess => 'Samsung設定を元の環境へ復元しました';
 
   @override
+  String get samsungRestoreDisplaySettings => '保存したディスプレイ設定を復元';
+
+  @override
+  String get samsungRestoreDisplaySettingsDescription =>
+      'この設定を有効にする前に保存したSamsungの外部解像度、ズーム、フォントサイズ、回転、配置に戻します。他のアプリが作成した仮想ディスプレイは削除されません。';
+
+  @override
   String get samsungConfirmTitle => '設定変更の確認';
 
   @override

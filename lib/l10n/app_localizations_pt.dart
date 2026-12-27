@@ -1266,6 +1266,13 @@ class AppLocalizationsPt extends AppLocalizations {
   String get samsungRestoreSuccess => 'Configurações do Samsung restauradas';
 
   @override
+  String get samsungRestoreDisplaySettings => 'Restaurar definições de ecrã guardadas';
+
+  @override
+  String get samsungRestoreDisplaySettingsDescription =>
+      'Restaura a resolução externa Samsung, o zoom, o tamanho do texto, a rotação e a disposição guardados antes de ativar estas definições. Não remove ecrãs virtuais criados por outras aplicações.';
+
+  @override
   String get samsungConfirmTitle => 'Confirmar o acesso às configurações';
 
   @override
@@ -4606,6 +4613,13 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
 
   @override
   String get samsungRestoreSuccess => 'Configurações do Samsung restauradas';
+
+  @override
+  String get samsungRestoreDisplaySettings => 'Restaurar definições de ecrã guardadas';
+
+  @override
+  String get samsungRestoreDisplaySettingsDescription =>
+      'Restaura a resolução externa Samsung, a escala, o tamanho da fonte, a rotação e o posicionamento salvos antes de ativar estas configurações. Não remove telas virtuais criadas por outros aplicativos.';
 
   @override
   String get samsungConfirmTitle => 'Confirmar o acesso às configurações';

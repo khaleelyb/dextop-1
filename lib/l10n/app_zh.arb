@@ -390,6 +390,8 @@
   "samsungSettingsTitle": "Samsung 桌面设置",
   "samsungSettingsSummary": "显示、输入和任务栏设置",
   "samsungRestoreSuccess": "已恢复 Samsung 设置",
+  "samsungRestoreDisplaySettings": "恢复已保存的显示设置",
+  "samsungRestoreDisplaySettingsDescription": "恢复启用这些设置前保存的 Samsung 外接显示分辨率、缩放、字体大小、旋转方向和排列方式。不会移除其他应用创建的虚拟显示屏。",
   "samsungConfirmTitle": "确认更改设置",
   "samsungPermanentWarning": "这些项目可能会永久影响 Dextop 和日常使用的桌面环境，直到重置为止。",
   "samsungAcceptEnable": "同意并启用",

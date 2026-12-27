@@ -1249,6 +1249,13 @@ class AppLocalizationsEn extends AppLocalizations {
   String get samsungRestoreSuccess => 'Samsung settings restored';
 
   @override
+  String get samsungRestoreDisplaySettings => 'Restore saved display settings';
+
+  @override
+  String get samsungRestoreDisplaySettingsDescription =>
+      'Restores the Samsung external resolution, zoom, font size, rotation, and arrangement saved before these settings were enabled. It does not remove virtual displays created by other apps.';
+
+  @override
   String get samsungConfirmTitle => 'Confirm settings access';
 
   @override

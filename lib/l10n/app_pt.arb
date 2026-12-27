@@ -390,6 +390,8 @@
   "samsungSettingsTitle": "Configurações do desktop Samsung",
   "samsungSettingsSummary": "Configurações da barra de tarefas, entrada e exibição",
   "samsungRestoreSuccess": "Configurações do Samsung restauradas",
+  "samsungRestoreDisplaySettings": "Restaurar definições de ecrã guardadas",
+  "samsungRestoreDisplaySettingsDescription": "Restaura a resolução externa Samsung, o zoom, o tamanho do texto, a rotação e a disposição guardados antes de ativar estas definições. Não remove ecrãs virtuais criados por outras aplicações.",
   "samsungConfirmTitle": "Confirmar o acesso às configurações",
   "samsungPermanentWarning": "Essas configurações podem afetar permanentemente o Dextop e o ambiente de trabalho usado normalmente até que eles sejam reiniciados.",
   "samsungAcceptEnable": "Aceitar e activar",

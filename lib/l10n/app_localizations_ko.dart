@@ -1209,6 +1209,13 @@ class AppLocalizationsKo extends AppLocalizations {
   String get samsungRestoreSuccess => 'Samsung 설정을 복원했습니다';
 
   @override
+  String get samsungRestoreDisplaySettings => '저장된 디스플레이 설정 복원';
+
+  @override
+  String get samsungRestoreDisplaySettingsDescription =>
+      '이 설정을 사용하기 전에 저장한 Samsung 외부 해상도, 확대, 글꼴 크기, 회전 및 배치를 복원합니다. 다른 앱이 만든 가상 디스플레이는 제거하지 않습니다.';
+
+  @override
   String get samsungConfirmTitle => '설정 변경 확인';
 
   @override

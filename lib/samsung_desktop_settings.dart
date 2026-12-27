@@ -199,6 +199,25 @@ class _SamsungDesktopSettingsPageState extends State<SamsungDesktopSettingsPage>
     }
   }
 
+  Future<void> restoreDisplaySettings() async {
+    try {
+      final state = await widget.bridge.restoreSamsungDisplaySettings();
+      if (!mounted) return;
+      setState(() {
+        values = Map<String, dynamic>.from(state['values'] as Map? ?? const {});
+        backupAvailable = state['backupAvailable'] == true;
+      });
+      M3ESnackbar.show(
+        context,
+        message: currentLocalizations().samsungRestoreSuccess,
+      );
+    } catch (exception) {
+      if (mounted) {
+        M3ESnackbar.show(context, message: exception.toString());
+      }
+    }
+  }
+
   Future<void> requestUnlock() async {
     final accepted = await M3EDialog.show<bool>(
       context,
@@ -531,6 +550,16 @@ class _SamsungDesktopSettingsPageState extends State<SamsungDesktopSettingsPage>
                     },
                     enabled: sensitiveSettingsUnlocked,
                     lockedAction: requestUnlock,
+                  ),
+                  M3EListItem(
+                    leading: const Icon(M3EIcons.restore_rounded),
+                    headline: currentLocalizations()
+                        .samsungRestoreDisplaySettings,
+                    supportingText: currentLocalizations()
+                        .samsungRestoreDisplaySettingsDescription,
+                    supportingMaxLines: null,
+                    enabled: backupAvailable,
+                    onTap: backupAvailable ? restoreDisplaySettings : null,
                   ),
                 ],
               ),
