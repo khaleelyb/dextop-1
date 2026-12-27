@@ -173,7 +173,7 @@ object EmbeddedPrivilegeServer {
                     true
                 }
                 EmbeddedPrivilegeProtocol.transactBinder -> {
-                    val target = data.readStrongBinder() ?: error("Missing binder")
+                    val target = checkNotNull(data.readStrongBinder())
                     val remoteCode = data.readInt()
                     val remoteFlags = data.readInt()
                     val nested = Parcel.obtain()

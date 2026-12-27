@@ -1692,6 +1692,9 @@ class AppLocalizationsZh extends AppLocalizations {
   String get nativeDevice => '设备';
 
   @override
+  String get nativeDextopMenu => 'Dextop 菜单';
+
+  @override
   String get nativeCoverDisplay => '外屏';
 
   @override

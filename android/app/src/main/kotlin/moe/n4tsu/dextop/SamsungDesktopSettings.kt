@@ -113,7 +113,10 @@ class SamsungDesktopSettings(private val context: Context) {
         check(privilegedAccess.isAvailable()) { NativeStrings.text("nativeShizukuUnavailable") }
         val missingSettings = DISPLAY_SETTING_IDS.filterNot(backup::has)
         check(missingSettings.isEmpty()) {
-            "Saved Samsung display settings are missing: ${missingSettings.joinToString()}"
+            moe.n4tsu.dextop.InlineStrings.format(
+                moe.n4tsu.dextop.localText("uiUnableToRestoreSamsungDesktopSetting0"),
+                missingSettings.joinToString()
+            )
         }
         DISPLAY_SETTING_IDS.forEach { id ->
             val entry = entries.getValue(id)

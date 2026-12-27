@@ -1718,6 +1718,9 @@ class AppLocalizationsKo extends AppLocalizations {
   String get nativeDevice => '기기';
 
   @override
+  String get nativeDextopMenu => 'Dextop 메뉴';
+
+  @override
   String get nativeCoverDisplay => '커버 디스플레이';
 
   @override

@@ -1707,6 +1707,9 @@ class AppLocalizationsJa extends AppLocalizations {
   String get nativeDevice => '端末';
 
   @override
+  String get nativeDextopMenu => 'Dextopメニュー';
+
+  @override
   String get nativeCoverDisplay => 'カバーディスプレイ';
 
   @override

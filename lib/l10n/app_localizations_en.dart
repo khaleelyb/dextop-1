@@ -1773,6 +1773,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get nativeDevice => 'Device';
 
   @override
+  String get nativeDextopMenu => 'Dextop menu';
+
+  @override
   String get nativeCoverDisplay => 'Cover display';
 
   @override

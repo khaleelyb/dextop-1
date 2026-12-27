@@ -554,6 +554,7 @@
   },
   "nativeUnknownPermissionResult": "Shizuku вернул неизвестный результат разрешения",
   "nativeDevice": "Устройство",
+  "nativeDextopMenu": "Меню Dextop",
   "nativeCoverDisplay": "Внешний экран",
   "nativeCoverDisplayDescription": "Открывает Android или создаёт независимый сеанс Dextop на внешнем экране",
   "nativeCoverAndroidDescription": "Использует внешний экран для обычного Android, не завершая сеанс Dextop на основном экране.",

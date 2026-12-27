@@ -58,20 +58,18 @@ internal object AutoVirtualDevice {
                     else -> null
                 }
             }.toTypedArray()
-            val raw = checkNotNull(create.invoke(manager, *arguments)) { "no virtual device" }
+            val raw = checkNotNull(create.invoke(manager, *arguments))
             val binder = raw.javaClass.getMethod("asBinder").invoke(raw) as IBinder
             // The device's own binder is called as the shell too: through the bundled runtime
             // where it serves Dextop, otherwise through Shizuku.
             val runtime = moe.n4tsu.dextop.privilege.DistributionPrivilegeRuntime
-            val shellBinder = if (runtime.available) checkNotNull(runtime.wrap(binder)) { "runtime gone" }
+            val shellBinder = if (runtime.available) checkNotNull(runtime.wrap(binder))
                 else rikka.shizuku.ShizukuBinderWrapper(binder)
             val device = Class.forName("android.companion.virtual.IVirtualDevice\$Stub")
                 .getMethod("asInterface", IBinder::class.java)
                 .invoke(null, shellBinder)
             // A bundled runtime older than this app cannot forward it; that shows here.
-            checkNotNull(runCatching { device.javaClass.getMethod("getDeviceId").invoke(device) }.getOrNull()) {
-                "virtual device not reachable as the shell"
-            }
+            checkNotNull(runCatching { device.javaClass.getMethod("getDeviceId").invoke(device) }.getOrNull())
             Log.i(TAG, "virtual device opened association=$association")
             current = device
             device
@@ -95,9 +93,9 @@ internal object AutoVirtualDevice {
             .find(privileged.execute("cmd", "companiondevice", "list", user).output)
             ?.groupValues?.get(1)?.toInt()
         find()?.let { return it }
-        val created = privileged.execute("cmd", "companiondevice", "associate", user, SHELL_PACKAGE,
+        privileged.execute("cmd", "companiondevice", "associate", user, SHELL_PACKAGE,
             ASSOCIATION_MAC, PROFILE, "true")
-        return checkNotNull(find()) { "companion association failed: ${created.error.ifBlank { created.output }}" }
+        return checkNotNull(find())
     }
 
     /** An AIDL listener of [type] that ignores every call (the device's activity and sound events). */

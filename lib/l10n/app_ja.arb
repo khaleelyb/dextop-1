@@ -554,6 +554,7 @@
   },
   "nativeUnknownPermissionResult": "Shizukuから不明な権限結果が返されました",
   "nativeDevice": "端末",
+  "nativeDextopMenu": "Dextopメニュー",
   "nativeCoverDisplay": "カバーディスプレイ",
   "nativeCoverDisplayDescription": "カバー画面で通常のAndroidを開くか、独立したDextopセッションを作成します",
   "nativeCoverAndroidDescription": "カバー画面を通常のAndroidとして使用します。メイン側のDextopセッションは継続します。",

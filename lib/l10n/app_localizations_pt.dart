@@ -1798,6 +1798,9 @@ class AppLocalizationsPt extends AppLocalizations {
   String get nativeDevice => 'Dispositivo';
 
   @override
+  String get nativeDextopMenu => 'Menu do Dextop';
+
+  @override
   String get nativeCoverDisplay => 'Tela externa';
 
   @override
@@ -5146,6 +5149,9 @@ class AppLocalizationsPtBr extends AppLocalizationsPt {
 
   @override
   String get nativeDevice => 'Dispositivo';
+
+  @override
+  String get nativeDextopMenu => 'Menu do Dextop';
 
   @override
   String get nativeCoverDisplay => 'Tela externa';

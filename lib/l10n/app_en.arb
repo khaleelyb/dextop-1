@@ -554,6 +554,7 @@
   },
   "nativeUnknownPermissionResult": "Shizuku returned an unknown permission result",
   "nativeDevice": "Device",
+  "nativeDextopMenu": "Dextop menu",
   "nativeCoverDisplay": "Cover display",
   "nativeCoverDisplayDescription": "Open Android or create an independent Dextop session on the cover display",
   "nativeCoverAndroidDescription": "Use the cover display for normal Android while the main Dextop session continues.",

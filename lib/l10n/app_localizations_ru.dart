@@ -1793,6 +1793,9 @@ class AppLocalizationsRu extends AppLocalizations {
   String get nativeDevice => 'Устройство';
 
   @override
+  String get nativeDextopMenu => 'Меню Dextop';
+
+  @override
   String get nativeCoverDisplay => 'Внешний экран';
 
   @override

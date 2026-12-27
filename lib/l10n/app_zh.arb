@@ -554,6 +554,7 @@
   },
   "nativeUnknownPermissionResult": "Shizuku 返回了未知的权限结果",
   "nativeDevice": "设备",
+  "nativeDextopMenu": "Dextop 菜单",
   "nativeCoverDisplay": "外屏",
   "nativeCoverDisplayDescription": "在外屏打开 Android，或创建独立的 Dextop 会话",
   "nativeCoverAndroidDescription": "将外屏用作普通 Android，主屏上的 Dextop 会话会继续运行。",

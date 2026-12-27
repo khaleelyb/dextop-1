@@ -3389,6 +3389,12 @@ abstract class AppLocalizations {
   /// **'端末'**
   String get nativeDevice;
 
+  /// No description provided for @nativeDextopMenu.
+  ///
+  /// In ja, this message translates to:
+  /// **'Dextopメニュー'**
+  String get nativeDextopMenu;
+
   /// No description provided for @nativeCoverDisplay.
   ///
   /// In ja, this message translates to:

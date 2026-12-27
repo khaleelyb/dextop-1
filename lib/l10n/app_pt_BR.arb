@@ -554,6 +554,7 @@
   },
   "nativeUnknownPermissionResult": "O Shizuku retornou um resultado de permissão desconhecido",
   "nativeDevice": "Dispositivo",
+  "nativeDextopMenu": "Menu do Dextop",
   "nativeCoverDisplay": "Tela externa",
   "nativeCoverDisplayDescription": "Abra o Android ou crie uma sessão Dextop independente na tela externa",
   "nativeCoverAndroidDescription": "Use a tela externa com o Android normal enquanto a sessão principal do Dextop continua.",
